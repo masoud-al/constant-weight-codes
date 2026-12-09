@@ -1,0 +1,63 @@
+{
+  "cell": {
+    "n": 25,
+    "d": 4,
+    "w": 6
+  },
+  "method": "Whole-space iterated local search with cached neighbors and conflict-count buckets",
+  "parameters": [
+    "seed=73",
+    "time_limit_seconds=150",
+    "workers=1"
+  ],
+  "command": [
+    "work/hunt_cached_buckets",
+    "25",
+    "4",
+    "6",
+    "work/a25-4-6/start.txt",
+    "work/a25-4-6/buckets-73.txt",
+    "150",
+    "73"
+  ],
+  "shell_command": "work/hunt_cached_buckets 25 4 6 work/a25-4-6/start.txt work/a25-4-6/buckets-73.txt 150 73",
+  "working_directory": "/home/gholi/work/gh/cwc/constant-weight-codes",
+  "repository_revision": "80d0d4cfa497ccfc854831d7b14a8a1b65ad5c1b",
+  "platform": "Linux-7.0.0-48-generic-x86_64-with-glibc2.43",
+  "cpu_model": "Intel(R) Xeon(R) CPU E5-1650 v3 @ 3.50GHz",
+  "hardware_threads_available": 12,
+  "input": {
+    "path": "work/a25-4-6/start.txt",
+    "sha256": "6d06fddb39647356c4c731b028e3674772c879ce9268795257cd1aaf89e5ebae",
+    "snapshot": "inputs/start.txt"
+  },
+  "output": "work/a25-4-6/buckets-73.txt",
+  "executable": {
+    "path": "work/hunt_cached_buckets",
+    "sha256": "e6c1b8582b9014b163d53aad6731abfef85fc730096f6ada79e717b9751b7b8e"
+  },
+  "sources": [
+    {
+      "path": "work/hunt_cached_buckets.c",
+      "sha256": "ddbc44445205fc7330a29566dafe04a654486d00f4b6b95aca18260170464b8e",
+      "snapshot": "sources/hunt_cached_buckets.c"
+    }
+  ],
+  "compile_command": "cc -Wall -Wextra -O3 -march=native -o work/hunt_cached_buckets work/hunt_cached_buckets.c",
+  "log": "work/a25-4-6/buckets-73.log",
+  "status": "finished",
+  "started_at": "2026-12-08 13:56:07.732869689 +0100",
+  "ended_at": "2026-12-08T13:13:27+00:00",
+  "exit_code": 0,
+  "log_sha256": "dd272710430c4abc5135b8890427a3e2e1faf289fef3657cef1fb5472c7466f8",
+  "candidate_generated": true,
+  "output_sha256": "fee0b4557ad24a9c82908b6804e1428e9a52ec7b27d38f8d13e7335408556149",
+  "verified": true,
+  "verification": "OK: A(25,4,6) >= 7954: 7954 words, length 25, weight 6, minimum distance 4 (31629081 pairs checked)",
+  "log_snapshot": "search.log",
+  "verified_output_snapshot": {
+    "path": "work/a25-4-6/buckets-73.txt",
+    "sha256": "fee0b4557ad24a9c82908b6804e1428e9a52ec7b27d38f8d13e7335408556149",
+    "snapshot": "outputs/buckets-73.txt"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "cell": {
+    "n": 26,
+    "d": 6,
+    "w": 11
+  },
+  "method": "Two-hour twelve-worker CPU portfolio search with shared ranked adjacency and longer exact repairs",
+  "parameters": [
+    "first_seed=1811",
+    "workers=12",
+    "worker_seconds=7200",
+    "cache_bytes=183573561600",
+    "merge_seconds=120",
+    "expansion_sizes=36,90,180,360",
+    "expansion_candidate_limits=4000,8000,16000,24000",
+    "expansion_seconds=90"
+  ],
+  "command": [
+    "bash",
+    "work/run-tools/snapshot_dense_session.sh",
+    "26",
+    "6",
+    "11",
+    "work/a26-6-11/start.txt",
+    "work/a26-6-11/extended-best.txt",
+    "1811",
+    "12",
+    "7200"
+  ],
+  "shell_command": "env CWC_SNAPSHOT_BINARY=work/run-tools/hunt_snapshots_shared_slot CWC_SNAPSHOT_MERGE_SECONDS=120 CWC_EXPANSION_SECONDS=90 bash work/run-tools/snapshot_dense_session.sh 26 6 11 work/a26-6-11/start.txt work/a26-6-11/extended-best.txt 1811 12 7200",
+  "environment_overrides": {
+    "CWC_SNAPSHOT_BINARY": "work/run-tools/hunt_snapshots_shared_slot",
+    "CWC_SNAPSHOT_MERGE_SECONDS": "120",
+    "CWC_EXPANSION_SECONDS": "90"
+  },
+  "working_directory": "/home/gholi/work/gh/cwc/constant-weight-codes",
+  "repository_revision": "8cd574a7f445c3308a4388c9c8629892d55bdd53",
+  "platform": "Linux-7.0.0-48-generic-x86_64-with-glibc2.43",
+  "cpu_model": "Intel(R) Xeon(R) CPU E5-1650 v3 @ 3.50GHz",
+  "hardware_threads_available": 12,
+  "input": {
+    "path": "work/a26-6-11/start.txt",
+    "sha256": "ead51817d36e495cc47fae44805ca2276c8e156d020bb28b739e231fb68e79b0",
+    "snapshot": "inputs/start.txt"
+  },
+  "other_inputs": [],
+  "output": "work/a26-6-11/extended-best.txt",
+  "executable": {
+    "path": "/usr/bin/bash",
+    "sha256": "3efccc187bafa75ff1e37d246270ab3e7aa559f242c7a52bf3ec2a1b5450bdbd"
+  },
+  "sources": [
+    {
+      "path": "work/run-tools/hunt_snapshots_shared_slot.c",
+      "sha256": "c0244c4e36f4f9f9418a50041f4d85eecdf557bc5d056be3beb80c307a289e13",
+      "snapshot": "sources/hunt_snapshots_shared_slot.c"
+    },
+    {
+      "path": "work/run-tools/shared_search.sh",
+      "sha256": "6d2a73522fd0669bfa9e828db159eac3ba37492105c9e48b799e3aa028ed9ee1",
+      "snapshot": "sources/shared_search.sh"
+    },
+    {
+      "path": "work/run-tools/snapshot_search.sh",
+      "sha256": "3cad3ab1e19e834508bb409cc3ca5c781d5a9b6deccebd1f7895348edefffe4b",
+      "snapshot": "sources/snapshot_search.sh"
+    },
+    {
+      "path": "work/run-tools/snapshot_dense_session.sh",
+      "sha256": "3b3eb2b243a7aa315dac60f150cf88f6ae33505d186c77339d5b2867caecc3af",
+      "snapshot": "sources/snapshot_dense_session.sh"
+    },
+    {
+      "path": "work/run-tools/merge_snapshots.py",
+      "sha256": "9d4000e9d9575957e436c6fca8530756a2c7832a008ddda4a523a0489544c1f3",
+      "snapshot": "sources/merge_snapshots.py"
+    },
+    {
+      "path": "work/run-tools/expand_plateau.py",
+      "sha256": "6032006fdab5361fb5cbc81de93e25b08933af3da13c7a411f97d9e358e95a4f",
+      "snapshot": "sources/expand_plateau.py"
+    },
+    {
+      "path": "work/run-tools/repair_d4_regions.py",
+      "sha256": "57a81672dd46647ec45f6eb27c7ede2cab0ae6f0c23313704bccb9cf10be0e81",
+      "snapshot": "sources/repair_d4_regions.py"
+    },
+    {
+      "path": "work/run-tools/dense_blockers.cpp",
+      "sha256": "7256691d0e5589befbf8d3b5d60fb56f2c1cef022788be1ab7c2054c01d34ff4",
+      "snapshot": "sources/dense_blockers.cpp"
+    },
+    {
+      "path": "work/run-tools/dense_blockers.py",
+      "sha256": "a8433b36294645b27b30dc151b740a6e05e544dd9db8763d4666a3eeaf257357",
+      "snapshot": "sources/dense_blockers.py"
+    },
+    {
+      "path": "work/run-tools/libdense_blockers.so",
+      "sha256": "c7e7d9719f36570a316050c612ec40913756bded04ddc1bb2818f88d4914db8a",
+      "snapshot": "sources/libdense_blockers.so"
+    }
+  ],
+  "compile_command": "cc -O3 -march=native -fopenmp work/run-tools/hunt_snapshots_shared_slot.c -o work/run-tools/hunt_snapshots_shared_slot",
+  "log": "work/a26-6-11/runs/extended-1811/search.log",
+  "status": "finished",
+  "started_at": "2026-12-08T21:44:22+00:00",
+  "memory_address_space_limit_bytes": 239044364288,
+  "timeout_seconds": 8520.0,
+  "elapsed_seconds": 7585.11,
+  "ended_at": "2026-12-08T23:50:48+00:00",
+  "exit_code": 0,
+  "log_sha256": "bcbaf142611af38c2b8f17bfa71577959097e23323a182356f4054c9685e746d",
+  "candidate_generated": true,
+  "output_sha256": "641631525334a00fda7726254a1253bbf14630b6fd81e6c6b6585ee24edf18d7",
+  "verified": true,
+  "verification": "OK: A(26,6,11) >= 12724: 12724 words, length 26, weight 11, minimum distance 6 (80943726 pairs checked)",
+  "verified_output_snapshot": {
+    "path": "work/a26-6-11/extended-best.txt",
+    "sha256": "641631525334a00fda7726254a1253bbf14630b6fd81e6c6b6585ee24edf18d7",
+    "snapshot": "outputs/extended-best.txt"
+  }
+}
